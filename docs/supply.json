@@ -1,13 +1,13 @@
 {
   "symbol": "DROP",
   "decimals": 6,
-  "total_supply": "989054.445532",
-  "circulating_supply": "989054.445532",
+  "total_supply": "989056.798689",
+  "circulating_supply": "989056.798689",
   "max_supply": "1000000.000000",
-  "issued_supply": "989054.445532",
+  "issued_supply": "989056.798689",
   "excluded_accounts": [],
   "issuer": "rszenFJoDdiGjyezQc8pME9KWDQH43Tswh",
-  "updated_at": "2026-12-24T09:20:53.910Z",
+  "updated_at": "2026-12-24T16:40:34.948Z",
   "info": {
     "xrpscan": "https://xrpscan.com/account/rszenFJoDdiGjyezQc8pME9KWDQH43Tswh"
   }
